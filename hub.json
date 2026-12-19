@@ -59,6 +59,24 @@
       "host": "This site",
       "created": "2026-11-22",
       "icon": "🚓"
+    },
+    {
+      "title": "Knobelpark",
+      "url": "apps/knobelpark/",
+      "type": "artifact",
+      "description": "Word-problem maths game with six illustrated stations, three levels, hints and worked solutions; add your own problems (German, Slovak, English)",
+      "tags": [
+        "games",
+        "kids",
+        "math",
+        "school",
+        "german",
+        "slovak",
+        "english"
+      ],
+      "host": "This site",
+      "created": "2026-12-19",
+      "icon": "🧩"
     }
   ]
 }
