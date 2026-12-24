@@ -77,6 +77,20 @@
       "host": "This site",
       "created": "2026-12-19",
       "icon": "🧩"
+    },
+    {
+      "title": "Tausend Wörter",
+      "url": "apps/tausend-woerter/",
+      "type": "artifact",
+      "description": "Spaced-repetition flashcards for 1000 common German words, both ways, with English or Slovak translations, noun genders, examples and read-aloud (German, English, Slovak)",
+      "tags": [
+        "german",
+        "slovak",
+        "english"
+      ],
+      "host": "This site",
+      "created": "2026-12-24",
+      "icon": "🗂️"
     }
   ]
 }
